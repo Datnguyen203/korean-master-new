@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Korean Master – Gia sư tiếng Hàn",
+  "short_name": "Korean Master",
+  "description": "Ứng dụng học tiếng Hàn cá nhân, theo lộ trình từ sơ cấp đến cao cấp",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131d",
+  "theme_color": "#10131d",
+  "orientation": "portrait",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
