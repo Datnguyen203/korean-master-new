@@ -1,0 +1,526 @@
+{
+  "한글": {
+    "slow": "kr_001_slow.mp3",
+    "normal": "kr_001_normal.mp3"
+  },
+  "자음": {
+    "slow": "kr_002_slow.mp3",
+    "normal": "kr_002_normal.mp3"
+  },
+  "모음": {
+    "slow": "kr_003_slow.mp3",
+    "normal": "kr_003_normal.mp3"
+  },
+  "음절": {
+    "slow": "kr_004_slow.mp3",
+    "normal": "kr_004_normal.mp3"
+  },
+  "한국": {
+    "slow": "kr_005_slow.mp3",
+    "normal": "kr_005_normal.mp3"
+  },
+  "ㄱ": {
+    "slow": "kr_006_slow.mp3",
+    "normal": "kr_006_normal.mp3"
+  },
+  "ㄴ": {
+    "slow": "kr_007_slow.mp3",
+    "normal": "kr_007_normal.mp3"
+  },
+  "ㄷ": {
+    "slow": "kr_008_slow.mp3",
+    "normal": "kr_008_normal.mp3"
+  },
+  "ㄹ": {
+    "slow": "kr_009_slow.mp3",
+    "normal": "kr_009_normal.mp3"
+  },
+  "ㅁ": {
+    "slow": "kr_010_slow.mp3",
+    "normal": "kr_010_normal.mp3"
+  },
+  "ㅂ": {
+    "slow": "kr_011_slow.mp3",
+    "normal": "kr_011_normal.mp3"
+  },
+  "ㅅ": {
+    "slow": "kr_012_slow.mp3",
+    "normal": "kr_012_normal.mp3"
+  },
+  "ㅇ": {
+    "slow": "kr_013_slow.mp3",
+    "normal": "kr_013_normal.mp3"
+  },
+  "ㅈ": {
+    "slow": "kr_014_slow.mp3",
+    "normal": "kr_014_normal.mp3"
+  },
+  "ㅊ": {
+    "slow": "kr_015_slow.mp3",
+    "normal": "kr_015_normal.mp3"
+  },
+  "ㅋ": {
+    "slow": "kr_016_slow.mp3",
+    "normal": "kr_016_normal.mp3"
+  },
+  "ㅌ": {
+    "slow": "kr_017_slow.mp3",
+    "normal": "kr_017_normal.mp3"
+  },
+  "ㅍ": {
+    "slow": "kr_018_slow.mp3",
+    "normal": "kr_018_normal.mp3"
+  },
+  "ㅎ": {
+    "slow": "kr_019_slow.mp3",
+    "normal": "kr_019_normal.mp3"
+  },
+  "ㄲ": {
+    "slow": "kr_020_slow.mp3",
+    "normal": "kr_020_normal.mp3"
+  },
+  "ㄸ": {
+    "slow": "kr_021_slow.mp3",
+    "normal": "kr_021_normal.mp3"
+  },
+  "ㅃ": {
+    "slow": "kr_022_slow.mp3",
+    "normal": "kr_022_normal.mp3"
+  },
+  "ㅆ": {
+    "slow": "kr_023_slow.mp3",
+    "normal": "kr_023_normal.mp3"
+  },
+  "ㅉ": {
+    "slow": "kr_024_slow.mp3",
+    "normal": "kr_024_normal.mp3"
+  },
+  "가 – 카 – 까": {
+    "slow": "kr_025_slow.mp3",
+    "normal": "kr_025_normal.mp3"
+  },
+  "다 – 타 – 따": {
+    "slow": "kr_026_slow.mp3",
+    "normal": "kr_026_normal.mp3"
+  },
+  "바 – 파 – 빠": {
+    "slow": "kr_027_slow.mp3",
+    "normal": "kr_027_normal.mp3"
+  },
+  "자 – 차 – 짜": {
+    "slow": "kr_028_slow.mp3",
+    "normal": "kr_028_normal.mp3"
+  },
+  "아": {
+    "slow": "kr_029_slow.mp3",
+    "normal": "kr_029_normal.mp3"
+  },
+  "야": {
+    "slow": "kr_030_slow.mp3",
+    "normal": "kr_030_normal.mp3"
+  },
+  "어": {
+    "slow": "kr_031_slow.mp3",
+    "normal": "kr_031_normal.mp3"
+  },
+  "여": {
+    "slow": "kr_032_slow.mp3",
+    "normal": "kr_032_normal.mp3"
+  },
+  "오": {
+    "slow": "kr_033_slow.mp3",
+    "normal": "kr_033_normal.mp3"
+  },
+  "요": {
+    "slow": "kr_034_slow.mp3",
+    "normal": "kr_034_normal.mp3"
+  },
+  "우": {
+    "slow": "kr_035_slow.mp3",
+    "normal": "kr_035_normal.mp3"
+  },
+  "유": {
+    "slow": "kr_036_slow.mp3",
+    "normal": "kr_036_normal.mp3"
+  },
+  "으": {
+    "slow": "kr_037_slow.mp3",
+    "normal": "kr_037_normal.mp3"
+  },
+  "이": {
+    "slow": "kr_038_slow.mp3",
+    "normal": "kr_038_normal.mp3"
+  },
+  "애": {
+    "slow": "kr_039_slow.mp3",
+    "normal": "kr_039_normal.mp3"
+  },
+  "얘": {
+    "slow": "kr_040_slow.mp3",
+    "normal": "kr_040_normal.mp3"
+  },
+  "에": {
+    "slow": "kr_041_slow.mp3",
+    "normal": "kr_041_normal.mp3"
+  },
+  "예": {
+    "slow": "kr_042_slow.mp3",
+    "normal": "kr_042_normal.mp3"
+  },
+  "와": {
+    "slow": "kr_043_slow.mp3",
+    "normal": "kr_043_normal.mp3"
+  },
+  "왜": {
+    "slow": "kr_044_slow.mp3",
+    "normal": "kr_044_normal.mp3"
+  },
+  "외": {
+    "slow": "kr_045_slow.mp3",
+    "normal": "kr_045_normal.mp3"
+  },
+  "워": {
+    "slow": "kr_046_slow.mp3",
+    "normal": "kr_046_normal.mp3"
+  },
+  "웨": {
+    "slow": "kr_047_slow.mp3",
+    "normal": "kr_047_normal.mp3"
+  },
+  "위": {
+    "slow": "kr_048_slow.mp3",
+    "normal": "kr_048_normal.mp3"
+  },
+  "의": {
+    "slow": "kr_049_slow.mp3",
+    "normal": "kr_049_normal.mp3"
+  },
+  "가": {
+    "slow": "kr_050_slow.mp3",
+    "normal": "kr_050_normal.mp3"
+  },
+  "너": {
+    "slow": "kr_051_slow.mp3",
+    "normal": "kr_051_normal.mp3"
+  },
+  "고": {
+    "slow": "kr_052_slow.mp3",
+    "normal": "kr_052_normal.mp3"
+  },
+  "누": {
+    "slow": "kr_053_slow.mp3",
+    "normal": "kr_053_normal.mp3"
+  },
+  "과": {
+    "slow": "kr_054_slow.mp3",
+    "normal": "kr_054_normal.mp3"
+  },
+  "간": {
+    "slow": "kr_055_slow.mp3",
+    "normal": "kr_055_normal.mp3"
+  },
+  "밥": {
+    "slow": "kr_056_slow.mp3",
+    "normal": "kr_056_normal.mp3"
+  },
+  "강": {
+    "slow": "kr_057_slow.mp3",
+    "normal": "kr_057_normal.mp3"
+  },
+  "권": {
+    "slow": "kr_058_slow.mp3",
+    "normal": "kr_058_normal.mp3"
+  },
+  "옷": {
+    "slow": "kr_059_slow.mp3",
+    "normal": "kr_059_normal.mp3"
+  },
+  "값": {
+    "slow": "kr_060_slow.mp3",
+    "normal": "kr_060_normal.mp3"
+  },
+  "어 – 오": {
+    "slow": "kr_061_slow.mp3",
+    "normal": "kr_061_normal.mp3"
+  },
+  "으 – 우": {
+    "slow": "kr_062_slow.mp3",
+    "normal": "kr_062_normal.mp3"
+  },
+  "애 – 에": {
+    "slow": "kr_063_slow.mp3",
+    "normal": "kr_063_normal.mp3"
+  },
+  "외 – 왜 – 웨": {
+    "slow": "kr_064_slow.mp3",
+    "normal": "kr_064_normal.mp3"
+  },
+  "의사": {
+    "slow": "kr_065_slow.mp3",
+    "normal": "kr_065_normal.mp3"
+  },
+  "회의": {
+    "slow": "kr_066_slow.mp3",
+    "normal": "kr_066_normal.mp3"
+  },
+  "사 – 싸": {
+    "slow": "kr_067_slow.mp3",
+    "normal": "kr_067_normal.mp3"
+  },
+  "달 – 탈 – 딸": {
+    "slow": "kr_068_slow.mp3",
+    "normal": "kr_068_normal.mp3"
+  },
+  "국": {
+    "slow": "kr_069_slow.mp3",
+    "normal": "kr_069_normal.mp3"
+  },
+  "밖": {
+    "slow": "kr_070_slow.mp3",
+    "normal": "kr_070_normal.mp3"
+  },
+  "산": {
+    "slow": "kr_071_slow.mp3",
+    "normal": "kr_071_normal.mp3"
+  },
+  "꽃": {
+    "slow": "kr_072_slow.mp3",
+    "normal": "kr_072_normal.mp3"
+  },
+  "달": {
+    "slow": "kr_073_slow.mp3",
+    "normal": "kr_073_normal.mp3"
+  },
+  "밤": {
+    "slow": "kr_074_slow.mp3",
+    "normal": "kr_074_normal.mp3"
+  },
+  "공": {
+    "slow": "kr_075_slow.mp3",
+    "normal": "kr_075_normal.mp3"
+  },
+  "한국어": {
+    "slow": "kr_076_slow.mp3",
+    "normal": "kr_076_normal.mp3"
+  },
+  "집에": {
+    "slow": "kr_077_slow.mp3",
+    "normal": "kr_077_normal.mp3"
+  },
+  "밥을": {
+    "slow": "kr_078_slow.mp3",
+    "normal": "kr_078_normal.mp3"
+  },
+  "옷이": {
+    "slow": "kr_079_slow.mp3",
+    "normal": "kr_079_normal.mp3"
+  },
+  "꽃을": {
+    "slow": "kr_080_slow.mp3",
+    "normal": "kr_080_normal.mp3"
+  },
+  "문을": {
+    "slow": "kr_081_slow.mp3",
+    "normal": "kr_081_normal.mp3"
+  },
+  "읽어요": {
+    "slow": "kr_082_slow.mp3",
+    "normal": "kr_082_normal.mp3"
+  },
+  "앉아요": {
+    "slow": "kr_083_slow.mp3",
+    "normal": "kr_083_normal.mp3"
+  },
+  "몫": {
+    "slow": "kr_084_slow.mp3",
+    "normal": "kr_084_normal.mp3"
+  },
+  "앉다": {
+    "slow": "kr_085_slow.mp3",
+    "normal": "kr_085_normal.mp3"
+  },
+  "많다": {
+    "slow": "kr_086_slow.mp3",
+    "normal": "kr_086_normal.mp3"
+  },
+  "읽다": {
+    "slow": "kr_087_slow.mp3",
+    "normal": "kr_087_normal.mp3"
+  },
+  "삶": {
+    "slow": "kr_088_slow.mp3",
+    "normal": "kr_088_normal.mp3"
+  },
+  "넓다": {
+    "slow": "kr_089_slow.mp3",
+    "normal": "kr_089_normal.mp3"
+  },
+  "밟다": {
+    "slow": "kr_090_slow.mp3",
+    "normal": "kr_090_normal.mp3"
+  },
+  "핥다": {
+    "slow": "kr_091_slow.mp3",
+    "normal": "kr_091_normal.mp3"
+  },
+  "읊다": {
+    "slow": "kr_092_slow.mp3",
+    "normal": "kr_092_normal.mp3"
+  },
+  "싫다": {
+    "slow": "kr_093_slow.mp3",
+    "normal": "kr_093_normal.mp3"
+  },
+  "국물": {
+    "slow": "kr_094_slow.mp3",
+    "normal": "kr_094_normal.mp3"
+  },
+  "먹는": {
+    "slow": "kr_095_slow.mp3",
+    "normal": "kr_095_normal.mp3"
+  },
+  "닫는": {
+    "slow": "kr_096_slow.mp3",
+    "normal": "kr_096_normal.mp3"
+  },
+  "있는": {
+    "slow": "kr_097_slow.mp3",
+    "normal": "kr_097_normal.mp3"
+  },
+  "밥물": {
+    "slow": "kr_098_slow.mp3",
+    "normal": "kr_098_normal.mp3"
+  },
+  "앞문": {
+    "slow": "kr_099_slow.mp3",
+    "normal": "kr_099_normal.mp3"
+  },
+  "꽃망울": {
+    "slow": "kr_100_slow.mp3",
+    "normal": "kr_100_normal.mp3"
+  },
+  "옷만": {
+    "slow": "kr_101_slow.mp3",
+    "normal": "kr_101_normal.mp3"
+  },
+  "신라": {
+    "slow": "kr_102_slow.mp3",
+    "normal": "kr_102_normal.mp3"
+  },
+  "설날": {
+    "slow": "kr_103_slow.mp3",
+    "normal": "kr_103_normal.mp3"
+  },
+  "난로": {
+    "slow": "kr_104_slow.mp3",
+    "normal": "kr_104_normal.mp3"
+  },
+  "칼날": {
+    "slow": "kr_105_slow.mp3",
+    "normal": "kr_105_normal.mp3"
+  },
+  "연락": {
+    "slow": "kr_106_slow.mp3",
+    "normal": "kr_106_normal.mp3"
+  },
+  "국밥": {
+    "slow": "kr_107_slow.mp3",
+    "normal": "kr_107_normal.mp3"
+  },
+  "옷고름": {
+    "slow": "kr_108_slow.mp3",
+    "normal": "kr_108_normal.mp3"
+  },
+  "밥상": {
+    "slow": "kr_109_slow.mp3",
+    "normal": "kr_109_normal.mp3"
+  },
+  "학교": {
+    "slow": "kr_110_slow.mp3",
+    "normal": "kr_110_normal.mp3"
+  },
+  "신고": {
+    "slow": "kr_111_slow.mp3",
+    "normal": "kr_111_normal.mp3"
+  },
+  "앉고": {
+    "slow": "kr_112_slow.mp3",
+    "normal": "kr_112_normal.mp3"
+  },
+  "축하": {
+    "slow": "kr_113_slow.mp3",
+    "normal": "kr_113_normal.mp3"
+  },
+  "좋다": {
+    "slow": "kr_114_slow.mp3",
+    "normal": "kr_114_normal.mp3"
+  },
+  "입학": {
+    "slow": "kr_115_slow.mp3",
+    "normal": "kr_115_normal.mp3"
+  },
+  "맏형": {
+    "slow": "kr_116_slow.mp3",
+    "normal": "kr_116_normal.mp3"
+  },
+  "맞히다": {
+    "slow": "kr_117_slow.mp3",
+    "normal": "kr_117_normal.mp3"
+  },
+  "그렇지": {
+    "slow": "kr_118_slow.mp3",
+    "normal": "kr_118_normal.mp3"
+  },
+  "굳이": {
+    "slow": "kr_119_slow.mp3",
+    "normal": "kr_119_normal.mp3"
+  },
+  "밭이": {
+    "slow": "kr_120_slow.mp3",
+    "normal": "kr_120_normal.mp3"
+  },
+  "같이": {
+    "slow": "kr_121_slow.mp3",
+    "normal": "kr_121_normal.mp3"
+  },
+  "해돋이": {
+    "slow": "kr_122_slow.mp3",
+    "normal": "kr_122_normal.mp3"
+  },
+  "미닫이": {
+    "slow": "kr_123_slow.mp3",
+    "normal": "kr_123_normal.mp3"
+  },
+  "안녕하세요.": {
+    "slow": "kr_124_slow.mp3",
+    "normal": "kr_124_normal.mp3"
+  },
+  "감사합니다.": {
+    "slow": "kr_125_slow.mp3",
+    "normal": "kr_125_normal.mp3"
+  },
+  "저는 한국어를 공부해요.": {
+    "slow": "kr_126_slow.mp3",
+    "normal": "kr_126_normal.mp3"
+  },
+  "오늘은 밥을 먹어요.": {
+    "slow": "kr_127_slow.mp3",
+    "normal": "kr_127_normal.mp3"
+  },
+  "친구하고 같이 집에 가요.": {
+    "slow": "kr_128_slow.mp3",
+    "normal": "kr_128_normal.mp3"
+  },
+  "오늘 날씨가 좋아요.": {
+    "slow": "kr_129_slow.mp3",
+    "normal": "kr_129_normal.mp3"
+  },
+  "어디에 가요?": {
+    "slow": "kr_130_slow.mp3",
+    "normal": "kr_130_normal.mp3"
+  },
+  "학교에 가요.": {
+    "slow": "kr_131_slow.mp3",
+    "normal": "kr_131_normal.mp3"
+  }
+}
